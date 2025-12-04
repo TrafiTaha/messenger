@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Same as light theme -->
+    <color name="primary">#0084FF</color>
+    <color name="primary_dark">#0066CC</color>
+    <color name="primary_light">#4A9EFF</color>
+    <color name="primary_gradient_start">#0084FF</color>
+    <color name="primary_gradient_end">#00C6FF</color>
+    <color name="primary_gradient_mid">#0099FF</color>
+
+    <!-- Accent -->
+    <color name="accent">#FF006E</color>
+    <color name="accent_light">#FF4D9E</color>
+
+    <!-- Backgrounds - Dark Theme -->
+    <color name="background">#18191A</color>
+    <color name="background_light">#242526</color>
+    <color name="background_dark">#18191A</color>
+    <color name="background_chat">#18191A</color>
+
+    <!-- Text Colors - Dark Theme -->
+    <color name="text_primary">#E4E6EB</color>
+    <color name="text_secondary">#B0B3B8</color>
+    <color name="text_hint">#65676B</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Message Bubbles - Dark Theme -->
+    <color name="message_sent">#0084FF</color>
+    <color name="message_sent_gradient_start">#0084FF</color>
+    <color name="message_sent_gradient_end">#00C6FF</color>
+    <color name="message_received">#3A3B3C</color>
+    <color name="message_sent_text">@color/text_white</color>
+    <color name="message_received_text">#E4E6EB</color>
+
+    <!-- Status Colors -->
+    <color name="online_status">#31A24C</color>
+    <color name="offline_status">#B0B3B8</color>
+    <color name="typing_indicator">#0084FF</color>
+
+    <!-- Others -->
+    <color name="divider">#3A3B3C</color>
+    <color name="error">#FA383E</color>
+    <color name="success">#31A24C</color>
+    <color name="warning">#F7B928</color>
+    <color name="shadow">#1A000000</color>
+    <color name="ripple">#1A0084FF</color>
+
+    <!-- Badge -->
+    <color name="badge_background">#FA383E</color>
+    <color name="badge_text">#FFFFFF</color>
+
+    <!-- Input -->
+    <color name="input_background">#3A3B3C</color>
+    <color name="input_text">#E4E6EB</color>
+
+    <!-- Legacy -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
+

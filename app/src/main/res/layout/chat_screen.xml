@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_chat">
+
+    <!-- Toolbar with Gradient -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/gradient_background"
+        android:elevation="8dp"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/text_white"
+        app:titleTextColor="@color/text_white"
+        app:title="Chat">
+
+        <!-- Call Buttons Container -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="end"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingEnd="8dp">
+
+            <!-- Voice Call Button -->
+            <ImageButton
+                android:id="@+id/voiceCallButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_voice_call"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Voice call"
+                android:layout_marginEnd="4dp" />
+
+            <!-- Video Call Button -->
+            <ImageButton
+                android:id="@+id/videoCallButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_video_call"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Video call" />
+        </LinearLayout>
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <!-- Typing Indicator -->
+    <TextView
+        android:id="@+id/typingIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="4dp"
+        android:textSize="12sp"
+        android:textColor="@color/typing_indicator"
+        android:textStyle="italic"
+        android:visibility="gone"
+        android:background="@color/background_light" />
+
+    <!-- Messages RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/messagesRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="8dp"
+        android:paddingBottom="16dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+    <!-- Message Input Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/background"
+        android:elevation="4dp">
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider" />
+
+        <!-- Input Area -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:gravity="center_vertical">
+
+            <!-- Attachment Button -->
+            <ImageButton
+                android:id="@+id/attachBtn"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@android:drawable/ic_menu_add"
+                android:contentDescription="@string/attachment"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:scaleType="centerInside"
+                android:tint="@color/primary" />
+
+            <!-- Message Input Container -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="4dp"
+                android:orientation="horizontal"
+                android:background="@drawable/input_background"
+                android:gravity="center_vertical"
+                android:minHeight="40dp">
+
+                <!-- Message EditText -->
+                <EditText
+                    android:id="@+id/messageInput"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="@string/message_hint"
+                    android:textSize="15sp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/text_hint"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="8dp"
+                    android:paddingVertical="8dp"
+                    android:background="@android:color/transparent"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:maxLines="4"
+                    android:scrollbars="vertical" />
+
+                <!-- Emoji Button -->
+                <ImageButton
+                    android:id="@+id/emojiBtn"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginEnd="8dp"
+                    android:src="@drawable/ic_emoji"
+                    android:contentDescription="Emoji"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:scaleType="centerInside" />
+            </LinearLayout>
+
+            <!-- Send Button -->
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/sendBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:src="@android:drawable/ic_menu_send"
+                android:contentDescription="@string/send"
+                app:fabCustomSize="40dp"
+                app:fabSize="mini"
+                app:backgroundTint="@color/primary"
+                app:tint="@color/text_white"
+                app:elevation="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
+
+    <!-- Scroll to Bottom FAB -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/scrollToBottomFab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="80dp"
+        android:src="@android:drawable/arrow_down_float"
+        app:fabSize="mini"
+        app:backgroundTint="@color/primary"
+        app:tint="@android:color/white"
+        app:elevation="6dp"
+        android:visibility="gone"
+        android:contentDescription="Scroll to bottom" />
+
+    <!-- Emoji Picker Container -->
+    <FrameLayout
+        android:id="@+id/emojiPickerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:visibility="gone" />
+
+</FrameLayout>

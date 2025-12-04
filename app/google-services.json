@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "486969362244",
+    "firebase_url": "https://simplemessenger-78f3d-default-rtdb.firebaseio.com",
+    "project_id": "simplemessenger-78f3d",
+    "storage_bucket": "simplemessenger-78f3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486969362244:android:4160c07d5e474a56bbb911",
+        "android_client_info": {
+          "package_name": "com.example.simplemessenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc5OnTZNPNUDSNMDhLDhwugPAGEF28XPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
